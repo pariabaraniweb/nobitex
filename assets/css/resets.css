@@ -1,0 +1,21 @@
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    border: none;
+}
+
+/* font */
+@font-face {
+    font-family: vazir;
+    src: url(../font/Vazir.woff);
+}
+
+body,
+button,
+input{
+    font-family: vazir;
+}
